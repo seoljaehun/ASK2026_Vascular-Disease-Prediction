@@ -166,7 +166,6 @@ ASK2026_Vascular-Disease-Prediction/
 │   └── Feature Engineering & Preprocessing
 ├── Image_Data/
 ├── Reference/
-│   └── reference.md
 └── README.md
 ```
 
